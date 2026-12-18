@@ -58,7 +58,3 @@ Nykaa spent heavily from June to August on Instagram influencers, Google Ads, an
   - CAC by Acquisition Channel (horizontal bar chart)
   - Total Orders by Category and Order Type (100% stacked column chart)
   - Repeat Rate by City (scrollable horizontal bar chart)
-
-## Reference
-
-Project structure and business case inspired by WsCube Tech's Power BI live session: [Power BI Project for Data Analyst | Build End-to-End Nykaa Interactive Dashboard](https://www.youtube.com/live/6Qu5HioQ9EU).
